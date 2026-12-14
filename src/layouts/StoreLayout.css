@@ -1,0 +1,9 @@
+.store-layout__page {
+  padding-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+  .store-layout__page {
+    padding-bottom: 0;
+  }
+}

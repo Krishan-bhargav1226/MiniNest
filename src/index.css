@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.announcement-bar {
+  width: 100%;
+  overflow: hidden;
+  background: #202a50;
+  color: #fff;
+  font-size: 0.75rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.announcement-track {
+  display: flex;
+  width: max-content;
+  min-width: 200%;
+  animation: announcement-scroll 22s linear infinite;
+  will-change: transform;
+}
+
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+
+.announcement-segment {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-width: 100vw;
+  padding: 0;
+  justify-content: center;
+}
+
+.announcement-highlight {
+  color: #d9b979;
+  font-weight: 600;
+}
+
+@keyframes announcement-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement-track {
+    animation: none;
+  }
+}
